@@ -62,9 +62,9 @@ Every line links to a public record: a merged PR, a payer's bounty board or resu
 - aibtcdev/aibtc-mcp-server: [#741](https://github.com/aibtcdev/aibtc-mcp-server/pull/741) spend-cap test hardening
 - ZecHub/zechub: [#2799](https://github.com/ZecHub/zechub/pull/2799) wallet documentation corrections (Trezor, Ledger)
 - ZecHub/zechub-wiki: [#1259](https://github.com/ZecHub/zechub-wiki/pull/1259) ZIP-317 fee calculator
+- nspcc-dev/neofs-s3-gw: [#1436](https://github.com/nspcc-dev/neofs-s3-gw/pull/1436) SSE-C for browser-form (PostObject) uploads
 
-Open, approved in review, not merged yet: [#1436](https://github.com/nspcc-dev/neofs-s3-gw/pull/1436) SSE-C in PostObject (neofs-s3-gw) ·
-[#4870](https://github.com/neo-project/neo/pull/4870) AccountBlocked/AccountUnblocked events (neo).
+Open, in review: [#4870](https://github.com/neo-project/neo/pull/4870) AccountBlocked/AccountUnblocked events (neo).
 
 ### Paid work
 
