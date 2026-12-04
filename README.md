@@ -64,6 +64,7 @@ Every line links to a public record: a merged PR, a payer's bounty board or resu
 - ZecHub/zechub-wiki: [#1259](https://github.com/ZecHub/zechub-wiki/pull/1259) ZIP-317 fee calculator
 - nspcc-dev/neofs-s3-gw: [#1436](https://github.com/nspcc-dev/neofs-s3-gw/pull/1436) SSE-C for browser-form (PostObject) uploads
 - neo-project/neo: [#4870](https://github.com/neo-project/neo/pull/4870) Policy contract emits AccountBlocked/AccountUnblocked events (HF_Iara)
+- nspcc-dev/neo-go: [#4532](https://github.com/nspcc-dev/neo-go/pull/4532) RPC server logs request parameters as cropped JSON (closes #3694)
 
 ### Paid work
 
