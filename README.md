@@ -64,7 +64,20 @@ Every line links to a public record: a merged PR, a payer's bounty board or resu
 - ZecHub/zechub-wiki: [#1259](https://github.com/ZecHub/zechub-wiki/pull/1259) ZIP-317 fee calculator
 - nspcc-dev/neofs-s3-gw: [#1436](https://github.com/nspcc-dev/neofs-s3-gw/pull/1436) SSE-C for browser-form (PostObject) uploads
 - neo-project/neo: [#4870](https://github.com/neo-project/neo/pull/4870) Policy contract emits AccountBlocked/AccountUnblocked events (HF_Iara)
-- nspcc-dev/neo-go: [#4532](https://github.com/nspcc-dev/neo-go/pull/4532) RPC server logs request parameters as cropped JSON (closes #3694)
+- nspcc-dev/neo-go: [#4532](https://github.com/nspcc-dev/neo-go/pull/4532) RPC server logs request parameters as cropped JSON (closes #3694) ·
+  [#4536](https://github.com/nspcc-dev/neo-go/pull/4536) CryptoLib test for G2 identity deserialization ·
+  [#4538](https://github.com/nspcc-dev/neo-go/pull/4538) neotest `SignTx` fails on an empty signers list
+- neo-project/neo-devpack-dotnet: [#2408](https://github.com/neo-project/neo-devpack-dotnet/pull/2408) `Enum.Equals` with an argument of the same enum type ·
+  [#2411](https://github.com/neo-project/neo-devpack-dotnet/pull/2411) inherited `Equals` on contract structs ·
+  [#2412](https://github.com/neo-project/neo-devpack-dotnet/pull/2412) `GetHashCode` on enum values ·
+  [#2413](https://github.com/neo-project/neo-devpack-dotnet/pull/2413) `GetHashCode` on bool, char and fixed-width integers ·
+  [#2414](https://github.com/neo-project/neo-devpack-dotnet/pull/2414) `HasValue`, `Value` and `GetValueOrDefault` on any `Nullable<T>` ·
+  [#2444](https://github.com/neo-project/neo-devpack-dotnet/pull/2444) analyzer NC4023 accepts 0x-prefixed UInt160/UInt256 literals
+- neo-project/neo-express: [#1008](https://github.com/neo-project/neo-express/pull/1008) correct transaction index in worknet notification keys ·
+  [#1009](https://github.com/neo-project/neo-express/pull/1009) worknet block log holds the block-level executions
+- CityOfZion/neo-mamba: [#435](https://github.com/CityOfZion/neo-mamba/pull/435) compiler supports `rename` on `@public` parameters
+- CityOfZion/dora: [#729](https://github.com/CityOfZion/dora/pull/729) format and lint staged files on commit (Husky)
+- nspcc-dev/neofs-sdk-go: [#937](https://github.com/nspcc-dev/neofs-sdk-go/pull/937) client errors match `context.Canceled`/`DeadlineExceeded` on caller cancellation
 
 ### Paid work
 
