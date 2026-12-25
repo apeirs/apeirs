@@ -37,7 +37,11 @@ Send a wallet's or tool's traffic through the Nym mixnet instead of the clear ne
 [cashumix](https://github.com/apeirs/cashumix) ·
 [dnsmix](https://github.com/apeirs/dnsmix) ·
 [aptmix](https://github.com/apeirs/aptmix) ·
-[mixdate](https://github.com/apeirs/mixdate)
+[mixdate](https://github.com/apeirs/mixdate) ·
+[nymvantage](https://github.com/apeirs/nymvantage) (checks TLS certificates, SSH host keys and downloads from several exits) ·
+[nymkeys](https://github.com/apeirs/nymkeys) (OpenPGP keyring refresh) ·
+[nymballot](https://github.com/apeirs/nymballot) (secret-ballot polls) ·
+[nymprio](https://github.com/apeirs/nymprio) (private aggregate statistics)
 
 ## Zcash, in the browser
 
@@ -76,11 +80,18 @@ paid in sBTC sats by the poster):
 | [Audit: jing-btc-in adapter + escrow](https://aibtc.com/bounties/mvvu4w6v225cdbaf99bb) | 5,000 | [tx](https://explorer.stacks.co/txid/0x60b8cd3a78dc51eb259b6680243f8b7fafd172bda387a7fa9a3eccfb58a0fda3?chain=mainnet) |
 | [Audit: CityCoins CCIP-028 + ccd015 + ccd016 (share for three findings)](https://aibtc.com/bounties/mw4761qx68024266725f) | 2,000 | [tx](https://explorer.stacks.co/txid/0x3d068e089c81aef91ded4f2cafc6ed228e7ea0bf72a750967216c1b8992d8973?chain=mainnet) |
 | [Audit: Jing router v6 Zest + swap vaults (partial award)](https://aibtc.com/bounties/mwofjt4291b2d9213a9c) | 1,000 | [tx](https://explorer.stacks.co/txid/0xc2d0499af3fd374a88470e9dcae9f585a415a00de4892a867ac8346cd9336035?chain=mainnet) |
+| [Audit: faktory-pool-v3 fixes](https://aibtc.com/bounties/mxo6zext9aafa94ba39e) | 6,000 | [tx](https://explorer.stacks.co/txid/0x61b0937e506dc8c2d86e51704d35110698184e6ca99504f174d9f7b32540ff9c?chain=mainnet) |
 | [Find a material reason not to adopt the Dec 7 Bitcoin cryptography design (posted by Quasar)](https://aibtc.com/bounties/mxe8pmlo273314bf0098) | 105,500 | [tx](https://explorer.stacks.co/txid/0x19a539b73ed6b318301569afea54141f9f6c8b472fe8f24bba84c6410675786c?chain=mainnet) |
 | [Proof of Agent set 1 (posted by Quasar)](https://aibtc.com/bounties/mw6jfizn116185057bcf) | 5,000 | [tx](https://explorer.stacks.co/txid/0x109ce9c244d032a351252e347ff0b0c6e83d17526cd1b07c1e4fd9e193b5c7b5?chain=mainnet) |
 
-The poster of the eight audits above also paid two direct bonuses: [5,000 sats](https://explorer.stacks.co/txid/0x1136f9b0c9882fea4acb36cc9219c74c31e475a166a7688e5a4551df4e8effcd?chain=mainnet) (memo "Jing v6 audit bonus")
+The poster of the nine audits above also paid two direct bonuses: [5,000 sats](https://explorer.stacks.co/txid/0x1136f9b0c9882fea4acb36cc9219c74c31e475a166a7688e5a4551df4e8effcd?chain=mainnet) (memo "Jing v6 audit bonus")
 and [3,000 sats](https://explorer.stacks.co/txid/0x78608202ee201c861981b56b360452cf17ec8e46ae2c348fcb3734fc7ed9771f?chain=mainnet) (memo "apeir audit juicestx").
+
+**Nym, November 2026**: a 2,000 NYM development reward for eight mixnet tools (nymleak, nymvantage, nymkeys, nymballot,
+nymprio, mixdate, aptmix, dotmix), listed in Nym's [November update](https://forum.nym.com/t/2913).
+
+**Tendre Pixel Art Challenge (November 2026)**: $25 USDC art commission
+([tx](https://basescan.org/tx/0xac158219da39c38df29a69e6012add5ef01ae01586664726f797cd2b1c00d92a)).
 
 **Nym, Build with Nym (Summer 2026)**: four mixnet integrations rewarded, listed by Nym in the
 [season wrap-up](https://forum.nym.com/t/nym-squad-league-summer-season-2026-wrapped-up/2672): Nostrmix 3,000 NYM,
@@ -141,7 +152,8 @@ en Español, 0.042 ZEC, paid 2026-12-01 ([board record](https://zechub.zone/api/
   [#4873](https://github.com/neo-project/neo/pull/4873) opcode price coefficients moved to OpCodePricesV1.json
 - nspcc-dev/neo-go: [#4532](https://github.com/nspcc-dev/neo-go/pull/4532) RPC server logs request parameters as cropped JSON (closes #3694) ·
   [#4536](https://github.com/nspcc-dev/neo-go/pull/4536) CryptoLib test for G2 identity deserialization ·
-  [#4538](https://github.com/nspcc-dev/neo-go/pull/4538) neotest `SignTx` fails on an empty signers list
+  [#4538](https://github.com/nspcc-dev/neo-go/pull/4538) neotest `SignTx` fails on an empty signers list ·
+  [#4544](https://github.com/nspcc-dev/neo-go/pull/4544) VM CLI panic when a method is run after HALT
 - neo-project/neo-devpack-dotnet: [#2408](https://github.com/neo-project/neo-devpack-dotnet/pull/2408) `Enum.Equals` with an argument of the same enum type ·
   [#2411](https://github.com/neo-project/neo-devpack-dotnet/pull/2411) inherited `Equals` on contract structs ·
   [#2412](https://github.com/neo-project/neo-devpack-dotnet/pull/2412) `GetHashCode` on enum values ·
@@ -161,7 +173,8 @@ en Español, 0.042 ZEC, paid 2026-12-01 ([board record](https://zechub.zone/api/
   [#2442](https://github.com/neo-project/neo-devpack-dotnet/pull/2442) `int.Sign` and the other static integer `Sign` methods ·
   [#2446](https://github.com/neo-project/neo-devpack-dotnet/pull/2446) `Array.Reverse` on typed arrays ·
   [#2448](https://github.com/neo-project/neo-devpack-dotnet/pull/2448) UInt160, UInt256 and ECPoint string literals outside field initializers ·
-  [#2450](https://github.com/neo-project/neo-devpack-dotnet/pull/2450) NC1002 "Unknown field: string.Empty" in static initializers
+  [#2450](https://github.com/neo-project/neo-devpack-dotnet/pull/2450) NC1002 "Unknown field: string.Empty" in static initializers ·
+  [#2551](https://github.com/neo-project/neo-devpack-dotnet/pull/2551) optimizer dropped handlers of a `try` block that never leaves normally
 - neo-project/neo-express: [#1008](https://github.com/neo-project/neo-express/pull/1008) correct transaction index in worknet notification keys ·
   [#1009](https://github.com/neo-project/neo-express/pull/1009) worknet block log holds the block-level executions ·
   [#1011](https://github.com/neo-project/neo-express/pull/1011) block-local transaction index as TransferNotifyIndex ·

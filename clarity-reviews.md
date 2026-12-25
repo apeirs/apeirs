@@ -8,14 +8,15 @@ A fixed-price review of a Stacks (Clarity) contract before it goes to mainnet.
 - **You get, within 48 hours:** a private gist covering every finding, each with its severity, the affected lines,
   a Clarinet or stxer test that reproduces it, and a suggested fix. Points I checked and found sound are listed too,
   so you can see what was covered.
-- **Payment:** after you have read the report. If it finds nothing, you still get the list of what was checked
-  and the tests.
+- **Payment:** after you have read the report. If it finds nothing, you get the list of what was checked
+  and the tests, and pay what you think that was worth, including nothing.
 - **Scope:** read-only review of code you own or are about to deploy. I don't touch live funds and I don't
   deploy anything. Findings stay private until you publish them.
 
 ## Record
 
-Paid audit bounties on AIBTC, all posted by the Jing/Juice team and paid in sBTC:
+Nine paid audit bounties on AIBTC, all from one poster (the Jing/Juice team), paid in sBTC
+([full list with payment transactions](README.md#paid-work)). Three of them:
 
 | Bounty | What was reviewed | Paid |
 |---|---|---|
@@ -23,7 +24,7 @@ Paid audit bounties on AIBTC, all posted by the Jing/Juice team and paid in sBTC
 | [mv8wal65](https://aibtc.com/bounties/mv8wal65aa4a0c11edcd) | Jing v6-3 live (market, router, core, ladder, 20 rungs, dispatch) + Juice pool | 10,000 sats, 10-16 |
 | [mviz88od](https://aibtc.com/bounties/mviz88od905e87317769) | Jing MM loop vaults (sell-sbtc + sell-stx mirror); first entry, 8 minutes after posting | 7,000 sats, 10-22 |
 
-The findings were fixed in the code before or at deploy.
+The findings in these three were fixed in the code before or at deploy.
 
 ## Ask for one
 
